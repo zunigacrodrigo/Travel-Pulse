@@ -1,0 +1,20 @@
+feature,area,priority,original,clone,notes
+Deslizar atracciones (sí/no) con foto,swipe,must,yes,no,Fotos reales de Wikimedia Commons; nunca fotos de Roameo
+Aprender gustos del viajero a partir de los swipes,swipe,must,yes,no,Alimenta el ánimo del día y el curador existente
+Invitar amigos por enlace,grupo,must,yes,no,Sin cuenta obligatoria para votar
+Cada miembro desliza por separado,grupo,must,yes,no,
+Ranking de atracciones por votos del grupo,grupo,must,yes,no,
+Itinerario de varios días optimizado por ruta,itinerario,must,yes,partial,Motor de Mi día genera un día; faltan varios días
+Colaboración en tiempo real,grupo,should,yes,no,Empezar con actualización al recargar
+Itinerario según preferencias colectivas,itinerario,should,yes,no,Consenso del grupo como entrada del motor
+Ver las atracciones mejor votadas,grupo,should,yes,no,
+Enlaces de reserva agregados,reservas,could,yes,no,Fuera de alcance por ahora (alianzas comerciales)
+Importar inspiración desde redes sociales,importar,could,yes,skip,Fuera de alcance: depende de accesos que sus términos suelen prohibir
+La tarjeta muestra estado real de hoy (abierto/clima/aire),travel-pulse,must,no,no,Añadido por Travel Pulse
+Cómo llegar en transporte público por parada,travel-pulse,must,no,partial,Transitous en Santiago y São Paulo
+Consenso de grupo respetando horarios y distancias,travel-pulse,must,no,no,Añadido por Travel Pulse
+Sensores pasivos abiertos por lugar,travel-pulse,should,no,partial,Lecturas de Wikipedia y notas de OSM ya existen
+Reportes de viajeros corroborados (PulseMesh),travel-pulse,should,no,yes,Ya existe
+«¿Estaba como esperabas?» al terminar,travel-pulse,should,no,no,Cierra el bucle esperado vs ocurrido
+Plan B por parada,travel-pulse,should,no,partial,Hay alternativas cercanas; falta plan B verificado
+Ánimo del día y variedad,travel-pulse,should,no,yes,Ya existe
